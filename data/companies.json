@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "November 19, 2026"
+  "updated": "December 3, 2026"
  },
  "companies": [
   {
@@ -127,12 +127,12 @@
    "url": "https://www.etched.com",
    "sector": "Hardware & Deep Tech",
    "status": "private",
-   "valuationUSD": 21000000000,
-   "valuationType": "last round",
-   "valuationDate": "2026-08",
-   "valuationNote": "Last round · Aug 2026",
-   "valuationDetail": "$700M led by Jane Street at $21B, Aug 2026 (TechCrunch). Prior: $300M Series C led by Sequoia at $10.3B, Jul 2026. Reported in Oct 2026 to be fielding offers at $40-50B; nothing closed",
-   "peakValuationUSD": 21000000000,
+   "valuationUSD": 40000000000,
+   "valuationType": "reported",
+   "valuationDate": "2026-12",
+   "valuationNote": "Reported · Dec 2026",
+   "valuationDetail": "The WSJ reported on Dec 1 2026 that Khosla Ventures is leading a new round that would value Etched at about $40B; the amount and other investors weren't disclosed, and neither company has announced it. Its last closed round was $700M led by Jane Street at $21B, Aug 2026 (TechCrunch). Prior: $300M Series C led by Sequoia at $10.3B, Jul 2026",
+   "peakValuationUSD": 40000000000,
    "totalRaisedUSD": 1900000000,
    "unicorn": true,
    "fellows": [
@@ -149,7 +149,9 @@
     "https://www.datacenterdynamics.com/en/news/inference-chip-startup-etched-raises-700m-doubles-valuation-to-21bn/",
     "https://techcrunch.com/2026/08/18/etcheds-valuation-doubles-to-21b-in-a-month/",
     "https://techcrunch.com/2026/07/23/ai-chip-startup-etched-defies-skeptics-hits-10-3b-valuation-from-big-name-investors/",
-    "https://techcrunch.com/2026/10/05/etched-fields-funding-offers-at-40b-valuation-sources-say/"
+    "https://techcrunch.com/2026/10/05/etched-fields-funding-offers-at-40b-valuation-sources-say/",
+    "https://www.wsj.com/pro/venture-capital/new-funding-round-led-by-khosla-ventures-would-value-chip-startup-etched-at-40-billion-b811d742",
+    "https://techfundingnews.com/khosla-to-lead-etched-round-at-40b-nearly-doubling-the-ai-chip-startups-value-in-4-months-report/"
    ],
    "onJobBoard": true,
    "logo": "assets/logos/etched.png",
