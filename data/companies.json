@@ -69,12 +69,12 @@
    "url": "https://cognition.ai",
    "sector": "AI",
    "status": "private",
-   "valuationUSD": 48000000000,
+   "valuationUSD": 78000000000,
    "valuationType": "last round",
-   "valuationDate": "2026-09",
-   "valuationNote": "Last round · Sep 2026",
-   "valuationDetail": "Series E of more than $2B led by Andreessen Horowitz and Accel at $48B, Sep 2026 (company blog; Bloomberg). Prior round: more than $1B at $26B, May 2026",
-   "peakValuationUSD": 48000000000,
+   "valuationDate": "2026-12",
+   "valuationNote": "Last round · Dec 2026",
+   "valuationDetail": "More than $3B led by Founders Fund, General Catalyst, Lightspeed, Khosla Ventures and Avenir at $78B, Dec 2026 (company blog; Reuters), with run-rate revenue above $1.4B. Prior: Series E of more than $2B led by Andreessen Horowitz and Accel at $48B, Sep 2026; Series D of more than $1B at $26B, May 2026",
+   "peakValuationUSD": 78000000000,
    "totalRaisedUSD": null,
    "unicorn": true,
    "fellows": [
@@ -87,7 +87,10 @@
     "https://www.sourcery.vc/p/how-the-thiel-fellowship-created",
     "https://siliconangle.com/2026/09/08/ai-coding-startup-cognition-raises-2b-at-48b-valuation-as-revenue-nears-900m/",
     "https://cognition.com/blog/series-e",
-    "https://www.bloomberg.com/news/articles/2026-09-08/ai-startup-cognition-raises-2-billion-at-a-48-billion-value"
+    "https://www.bloomberg.com/news/articles/2026-09-08/ai-startup-cognition-raises-2-billion-at-a-48-billion-value",
+    "https://cognition.com/blog/cognition-at-78b",
+    "https://x.com/cognition/status/2128555235354292489",
+    "https://www.investing.com/news/stock-market-news/ai-startup-cognition-valued-at-78-billion-in-3-billion-funding-round-5065329"
    ],
    "logo": "assets/logos/cognition.png",
    "titles": {

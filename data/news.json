@@ -4,6 +4,19 @@
  },
  "news": [
   {
+   "date": "2026-12-03",
+   "title": "AI startup Cognition valued at $78 billion in $3 billion funding round",
+   "source": "Reuters via Investing.com",
+   "url": "https://www.investing.com/news/stock-market-news/ai-startup-cognition-valued-at-78-billion-in-3-billion-funding-round-5065329",
+   "summary": "Cognition, the maker of the Devin coding agent that Walden Yan co-founded, raised more than $3B at a $78B valuation from a group led by Founders Fund, General Catalyst, Lightspeed, Khosla Ventures and Avenir. That is up from $48B in September, and the company says its revenue run rate has passed $1.4B.",
+   "fellows": [
+    "walden-yan"
+   ],
+   "companies": [
+    "cognition"
+   ]
+  },
+  {
    "date": "2026-12-01",
    "title": "New Funding Round Led by Khosla Ventures Would Value Chip Startup Etched at $40 Billion",
    "source": "The Wall Street Journal",
